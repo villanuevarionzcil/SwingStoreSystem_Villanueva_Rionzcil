@@ -1,0 +1,11 @@
+# NetBeans generated files
+dist/
+build/
+nbproject/private/
+nbproject/*/build/
+**/*.class
+**/*.log
+**/*.war
+**/*.ear
+**/nbbuild/
+**/nbdist/
